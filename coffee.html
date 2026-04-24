@@ -1,0 +1,324 @@
+<html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KOFFEE. | Specialty Roasters</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&amp;display=swap" rel="stylesheet">
+    <style>
+        /* Custom UI element base styling overriding defaults to remain minimal */
+        input:focus, button:focus { outline: none; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #e7e5e4; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #d6d3d1; }
+        
+        /* Custom toggle base */
+        .toggle-checkbox:checked { right: 0; border-color: #292524; }
+        .toggle-checkbox:checked + .toggle-label { background-color: #292524; }
+        .toggle-checkbox:checked + .toggle-label:after { transform: translateX(100%); border-color: #fff; background-color: #fff; }
+    </style>
+</head>
+<body class="bg-[#FDFBF7] text-stone-800 font-[Inter] font-light antialiased selection:bg-stone-800 selection:text-white flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 w-full bg-[#FDFBF7]/80 backdrop-blur-md border-b border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Mobile Menu Button -->
+                <div class="flex items-center md:hidden">
+                    <button class="text-stone-500 hover:text-stone-900 transition-colors">
+                        <iconify-icon icon="solar:hamburger-menu-linear" width="24" height="24"></iconify-icon>
+                    </button>
+                </div>
+
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center justify-center flex-1 md:justify-start md:flex-none">
+                    <a href="#" class="text-lg font-medium tracking-tighter text-stone-900 uppercase">
+                        K O F F E E .
+                    </a>
+                </div>
+
+                <!-- Desktop Links -->
+                <div class="hidden md:flex items-center justify-center flex-1 space-x-8">
+                    <a href="#" class="text-sm text-stone-900 font-normal">Shop</a>
+                    <a href="#" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">Subscriptions</a>
+                    <a href="#" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">Brew Guides</a>
+                    <a href="#" class="text-sm text-stone-500 hover:text-stone-900 transition-colors">Our Story</a>
+                </div>
+
+                <!-- Icons -->
+                <div class="flex items-center space-x-4 md:space-x-5">
+                    <button class="text-stone-500 hover:text-stone-900 transition-colors hidden sm:block">
+                        <iconify-icon icon="solar:magnifer-linear" width="22" height="22"></iconify-icon>
+                    </button>
+                    <button class="text-stone-500 hover:text-stone-900 transition-colors hidden sm:block">
+                        <iconify-icon icon="solar:user-circle-linear" width="22" height="22"></iconify-icon>
+                    </button>
+                    <button class="text-stone-900 relative group flex items-center">
+                        <iconify-icon icon="solar:cart-large-minimalistic-linear" width="22" height="22"></iconify-icon>
+                        <span class="absolute -top-1.5 -right-1.5 bg-stone-900 text-[#FDFBF7] text-[0.65rem] font-normal h-4 w-4 rounded-full flex items-center justify-center">2</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="flex-grow">
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+                <div class="max-w-xl">
+                    <div class="inline-flex items-center space-x-2 bg-stone-100 border border-stone-200 rounded-full px-3 py-1 mb-6">
+                        <span class="w-1.5 h-1.5 bg-green-500 rounded-full"></span>
+                        <span class="text-xs font-normal text-stone-600">Fresh roast batch available</span>
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-medium tracking-tight text-stone-900 leading-[1.1] mb-6">
+                        Elevate your morning ritual.
+                    </h1>
+                    <p class="text-base md:text-lg text-stone-500 mb-8 max-w-md leading-relaxed">
+                        Single-origin beans and curated blends, roasted to order and delivered directly to your door. Experience coffee as it was meant to be.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+                        <a href="#shop" class="inline-flex justify-center items-center px-6 py-3 border border-transparent text-sm font-medium rounded-lg text-[#FDFBF7] bg-stone-900 hover:bg-stone-800 transition-colors">
+                            Shop Collection
+                        </a>
+                        <a href="#guide" class="inline-flex justify-center items-center px-6 py-3 border border-stone-200 text-sm font-medium rounded-lg text-stone-900 bg-transparent hover:bg-stone-50 transition-colors">
+                            Take the Quiz
+                        </a>
+                    </div>
+                </div>
+                <div class="relative h-[60vh] lg:h-[70vh] w-full rounded-2xl overflow-hidden bg-stone-100">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&amp;w=1200&amp;auto=format&amp;fit=crop" alt="Pour over coffee" class="absolute inset-0 w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-stone-900/10"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop Section -->
+        <section id="shop" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-stone-200/50">
+            <div class="flex flex-col md:flex-row md:items-center justify-between mb-10 space-y-4 md:space-y-0">
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-medium tracking-tight text-stone-900">Featured Roasts</h2>
+                </div>
+                
+                <!-- Filters -->
+                <div class="flex items-center space-x-2 md:space-x-3 overflow-x-auto pb-2 md:pb-0 scrollbar-hide">
+                    <button class="whitespace-nowrap px-4 py-2 rounded-full bg-stone-900 text-[#FDFBF7] text-xs font-normal border border-stone-900 transition-colors">All</button>
+                    <button class="whitespace-nowrap px-4 py-2 rounded-full bg-transparent text-stone-600 text-xs font-normal border border-stone-200 hover:border-stone-300 transition-colors">Single Origin</button>
+                    <button class="whitespace-nowrap px-4 py-2 rounded-full bg-transparent text-stone-600 text-xs font-normal border border-stone-200 hover:border-stone-300 transition-colors">Blends</button>
+                    <button class="whitespace-nowrap px-4 py-2 rounded-full bg-transparent text-stone-600 text-xs font-normal border border-stone-200 hover:border-stone-300 transition-colors">Espresso</button>
+                    <div class="w-px h-4 bg-stone-300 mx-2 hidden sm:block"></div>
+                    <button class="whitespace-nowrap flex items-center space-x-1 px-3 py-2 rounded-full bg-stone-50 text-stone-900 text-xs font-normal border border-stone-200 hover:bg-stone-100 transition-colors">
+                        <iconify-icon icon="solar:tuning-square-2-linear" width="16" height="16"></iconify-icon>
+                        <span>Filter</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
+                <!-- Product 1 -->
+                <div class="group flex flex-col">
+                    <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-stone-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?q=80&amp;w=600&amp;auto=format&amp;fit=crop" alt="Coffee Bag" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500 ease-out">
+                        <button class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-stone-500 hover:text-red-500 transition-colors opacity-0 group-hover:opacity-100">
+                            <iconify-icon icon="solar:heart-linear" width="18" height="18"></iconify-icon>
+                        </button>
+                        <div class="absolute bottom-3 left-3 flex space-x-1">
+                            <span class="px-2 py-1 bg-white/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-wider font-medium text-stone-800 rounded">Light Roast</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-base font-medium text-stone-900">Ethiopia Yirgacheffe</h3>
+                            <p class="text-sm text-stone-500 mt-1">Floral, Jasmine, Peach</p>
+                        </div>
+                        <p class="text-sm font-medium text-stone-900">$22.00</p>
+                    </div>
+                    <button class="mt-4 w-full py-2.5 border border-stone-200 rounded-lg text-sm text-stone-900 hover:border-stone-900 transition-colors flex justify-center items-center space-x-2">
+                        <iconify-icon icon="solar:bag-3-linear" width="16" height="16"></iconify-icon>
+                        <span>Add to Cart</span>
+                    </button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="group flex flex-col">
+                    <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-stone-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1587734195503-904fca47e0e9?q=80&amp;w=600&amp;auto=format&amp;fit=crop" alt="Coffee Bag" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500 ease-out">
+                        <button class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-stone-500 hover:text-red-500 transition-colors opacity-0 group-hover:opacity-100">
+                            <iconify-icon icon="solar:heart-linear" width="18" height="18"></iconify-icon>
+                        </button>
+                        <div class="absolute bottom-3 left-3 flex space-x-1">
+                            <span class="px-2 py-1 bg-white/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-wider font-medium text-stone-800 rounded">Medium Roast</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-base font-medium text-stone-900">Colombia Supremo</h3>
+                            <p class="text-sm text-stone-500 mt-1">Caramel, Apple, Cocoa</p>
+                        </div>
+                        <p class="text-sm font-medium text-stone-900">$19.00</p>
+                    </div>
+                    <button class="mt-4 w-full py-2.5 border border-stone-200 rounded-lg text-sm text-stone-900 hover:border-stone-900 transition-colors flex justify-center items-center space-x-2">
+                        <iconify-icon icon="solar:bag-3-linear" width="16" height="16"></iconify-icon>
+                        <span>Add to Cart</span>
+                    </button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="group flex flex-col">
+                    <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-stone-100 mb-4">
+                        <img src="https://images.unsplash.com/photo-1611162458324-aae1eb4129a4?q=80&amp;w=600&amp;auto=format&amp;fit=crop" alt="Coffee Bag" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500 ease-out">
+                        <button class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-stone-500 hover:text-red-500 transition-colors opacity-0 group-hover:opacity-100">
+                            <iconify-icon icon="solar:heart-linear" width="18" height="18"></iconify-icon>
+                        </button>
+                        <div class="absolute bottom-3 left-3 flex space-x-1">
+                            <span class="px-2 py-1 bg-stone-900/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-wider font-medium text-white rounded">Dark Roast</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-base font-medium text-stone-900">Midnight Espresso</h3>
+                            <p class="text-sm text-stone-500 mt-1">Dark Chocolate, Molasses</p>
+                        </div>
+                        <p class="text-sm font-medium text-stone-900">$24.00</p>
+                    </div>
+                    <button class="mt-4 w-full py-2.5 border border-stone-200 rounded-lg text-sm text-stone-900 hover:border-stone-900 transition-colors flex justify-center items-center space-x-2">
+                        <iconify-icon icon="solar:bag-3-linear" width="16" height="16"></iconify-icon>
+                        <span>Add to Cart</span>
+                    </button>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="group flex flex-col">
+                    <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-stone-100 mb-4">
+                        <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" alt="Coffee Bag" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500 ease-out grayscale-[20%]">
+                        <button class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-stone-500 hover:text-red-500 transition-colors opacity-0 group-hover:opacity-100">
+                            <iconify-icon icon="solar:heart-linear" width="18" height="18"></iconify-icon>
+                        </button>
+                        <div class="absolute bottom-3 left-3 flex space-x-1">
+                            <span class="px-2 py-1 bg-white/90 backdrop-blur-sm text-[0.65rem] uppercase tracking-wider font-medium text-stone-800 rounded">Decaf</span>
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-base font-medium text-stone-900">Swiss Water Decaf</h3>
+                            <p class="text-sm text-stone-500 mt-1">Graham Cracker, Honey</p>
+                        </div>
+                        <p class="text-sm font-medium text-stone-900">$20.00</p>
+                    </div>
+                    <button class="mt-4 w-full py-2.5 border border-stone-200 rounded-lg text-sm text-stone-900 hover:border-stone-900 transition-colors flex justify-center items-center space-x-2">
+                        <iconify-icon icon="solar:bag-3-linear" width="16" height="16"></iconify-icon>
+                        <span>Add to Cart</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subscription / Advanced Feature -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="bg-stone-900 rounded-2xl overflow-hidden flex flex-col md:flex-row relative">
+                <!-- Abstract subtle pattern -->
+                <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 20px 20px;"></div>
+                
+                <div class="p-8 md:p-12 lg:p-16 flex-1 flex flex-col justify-center z-10">
+                    <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur border border-white/10 rounded-full px-3 py-1 mb-6 self-start">
+                        <iconify-icon icon="solar:calendar-date-linear" width="14" height="14" class="text-stone-300"></iconify-icon>
+                        <span class="text-xs font-normal text-stone-300">Subscribe &amp; Save</span>
+                    </div>
+                    <h2 class="text-2xl md:text-4xl font-medium tracking-tight text-white mb-4">Never run out of good coffee.</h2>
+                    <p class="text-stone-400 text-sm md:text-base mb-8 max-w-md">
+                        Get freshly roasted beans delivered on your schedule. Modify, skip, or cancel anytime. Save 15% on every order.
+                    </p>
+                    
+                    <!-- Custom Toggle UI Mockup -->
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-4 max-w-sm flex items-center justify-between mb-8">
+                        <div>
+                            <p class="text-sm font-medium text-white">Monthly Delivery</p>
+                            <p class="text-xs text-stone-500">2 bags every 4 weeks</p>
+                        </div>
+                        <div class="relative inline-block w-10 mr-2 align-middle select-none transition duration-200 ease-in">
+                            <input type="checkbox" name="toggle" id="toggle" class="toggle-checkbox absolute block w-5 h-5 rounded-full bg-white border-4 appearance-none cursor-pointer z-10 top-[2px] left-[2px] transition-transform duration-300" checked="">
+                            <label for="toggle" class="toggle-label block overflow-hidden h-6 rounded-full bg-stone-700 cursor-pointer transition-colors duration-300"></label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <a href="#" class="inline-flex justify-center items-center px-6 py-3 border border-transparent text-sm font-medium rounded-lg text-stone-900 bg-white hover:bg-stone-100 transition-colors">
+                            Build Your Subscription
+                        </a>
+                    </div>
+                </div>
+                <div class="w-full md:w-2/5 lg:w-1/2 h-64 md:h-auto relative z-10">
+                    <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/4734259a-bad7-422f-981e-ce01e79184f2_1600w.jpg" alt="Coffee beans pouring" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-stone-200 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8 mb-12">
+                
+                <div class="col-span-1 md:col-span-1">
+                    <a href="#" class="text-xl font-medium tracking-tighter text-stone-900 uppercase block mb-4">
+                        K O F F E E .
+                    </a>
+                    <p class="text-xs text-stone-500 max-w-xs leading-relaxed">
+                        Sourcing the finest beans from sustainable farms worldwide, roasted with precision in Brooklyn, NY.
+                    </p>
+                </div>
+
+                <div class="col-span-1">
+                    <h4 class="text-sm font-medium text-stone-900 mb-4 tracking-tight">Shop</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">All Coffee</a></li>
+                        <li><a href="#" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">Equipment</a></li>
+                        <li><a href="#" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">Merchandise</a></li>
+                        <li><a href="#" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">Gift Cards</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-span-1">
+                    <h4 class="text-sm font-medium text-stone-900 mb-4 tracking-tight">Support</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">FAQ</a></li>
+                        <li><a href="#" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">Shipping &amp; Returns</a></li>
+                        <li><a href="#" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="text-xs text-stone-500 hover:text-stone-900 transition-colors">Wholesale</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-span-1">
+                    <h4 class="text-sm font-medium text-stone-900 mb-4 tracking-tight">Stay Connected</h4>
+                    <p class="text-xs text-stone-500 mb-4">Subscribe for early access to new roasts and brew guides.</p>
+                    <form class="flex flex-col space-y-2">
+                        <div class="relative">
+                            <input type="email" placeholder="Email address" class="w-full bg-stone-50 border border-stone-200 rounded-lg px-4 py-2.5 text-xs text-stone-900 placeholder-stone-400 focus:border-stone-900 focus:bg-white transition-colors">
+                        </div>
+                        <button type="submit" class="w-full bg-stone-900 text-white rounded-lg px-4 py-2.5 text-xs font-medium hover:bg-stone-800 transition-colors">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="border-t border-stone-200 pt-8 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <p class="text-[0.65rem] text-stone-400 uppercase tracking-widest">
+                    © 2024 Koffee Roasters. All rights reserved.
+                </p>
+                <div class="flex space-x-4 text-stone-400">
+                    <a href="#" class="hover:text-stone-900 transition-colors"><iconify-icon icon="solar:card-outline" width="20" height="20"></iconify-icon></a>
+                    <a href="#" class="hover:text-stone-900 transition-colors"><iconify-icon icon="solar:letter-linear" width="20" height="20"></iconify-icon></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+</body></html>
